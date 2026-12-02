@@ -1,6 +1,7 @@
 # Eternal Spring Lead Follow-Up
 
 By [Eternal Spring](https://eternalspringai.com). Questions: sales@eternalspringai.com
+Or Call (949) 415-8021
 
 Helpers that draft messages for small businesses. They write drafts only. They never send anything, and the business reviews and approves every message.
 
